@@ -1,0 +1,92 @@
+# ==========================================
+# Dependencias (Aplica a raíz, front y back)
+# ==========================================
+node_modules/
+.pnp
+.pnp.js
+
+# ==========================================
+# Variables de entorno y secretos (CRÍTICO)
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ==========================================
+# Builds, compilados y caché (Front & Back)
+# ==========================================
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+.svelte-kit/
+.astro/
+.vite/
+.turbo/
+.cache/
+*.tsbuildinfo
+
+# ==========================================
+# Testing y cobertura
+# ==========================================
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# ==========================================
+# Logs y temporales
+# ==========================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.pid
+*.seed
+*.pid.lock
+tmp/
+temp/
+
+# ==========================================
+# Bases de datos locales y ORM
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+prisma/*.db
+prisma/*.db-journal
+
+# ==========================================
+# Editores e IDEs
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# Sistemas operativos
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
